@@ -426,6 +426,14 @@ a:hover { color: var(--color-arches-red-dark); }
   color: var(--color-arches-red);
   text-decoration: underline;
 }
+/* a rule rather than a glyph: "/" reads as "or", and "·" is already used by the meta row */
+.owner-separator {
+  display: inline-block;
+  height: 0.85em;
+  margin: 0 0.25rem;
+  vertical-align: -0.1em;
+  border-left: 1px solid var(--color-border);
+}
 .card-summary {
   font-size: 0.875rem;
   color: var(--color-text);
