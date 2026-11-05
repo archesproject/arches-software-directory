@@ -325,8 +325,6 @@ a:hover { color: var(--color-arches-red-dark); }
   display: inline-flex;
   align-items: center;
   margin-left: 0.3rem;
-  position: relative;
-  cursor: help;
   vertical-align: middle;
 }
 .archesproject-mark-logo {
@@ -334,8 +332,12 @@ a:hover { color: var(--color-arches-red-dark); }
   width: auto;
   filter: brightness(0) saturate(100%) invert(20%) sepia(90%) saturate(1200%) hue-rotate(335deg) brightness(95%);
 }
-.archesproject-mark::after {
-  content: "Maintained by the Arches Project core team";
+[data-tooltip] {
+  position: relative;
+  cursor: help;
+}
+[data-tooltip]::after {
+  content: attr(data-tooltip);
   position: absolute;
   top: calc(100% + 0.4rem);
   left: 50%;
@@ -344,7 +346,11 @@ a:hover { color: var(--color-arches-red-dark); }
   color: white;
   font-size: 0.75rem;
   font-family: var(--font-sans);
-  white-space: nowrap;
+  font-weight: 400;
+  white-space: normal;
+  width: max-content;
+  max-width: 18rem;
+  text-align: center;
   padding: 0.3rem 0.6rem;
   border-radius: var(--radius-card);
   pointer-events: none;
@@ -352,8 +358,18 @@ a:hover { color: var(--color-arches-red-dark); }
   transition: opacity 0.15s;
   z-index: 10;
 }
-.archesproject-mark:hover::after {
+[data-tooltip]:hover::after,
+[data-tooltip]:focus-visible::after {
   opacity: 1;
+}
+/* contributor names match the maintainer link wherever they are placed */
+.package-card .card-contributor {
+  color: var(--color-text-muted);
+  text-decoration: none;
+}
+.package-card .card-contributor:hover {
+  color: var(--color-arches-red);
+  text-decoration: underline;
 }
 .card-header {
   display: flex;

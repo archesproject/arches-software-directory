@@ -37,6 +37,24 @@
       "description": "URL for package documentation.",
       "format": "uri"
     },
+    "contributors": {
+      "type": "array",
+      "description": "Organizations or people credited for non-maintenance contributions such as sponsorship or funding. Maintainers belong in 'maintainers'.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name"],
+        "properties": {
+          "name": { "type": "string", "minLength": 1 },
+          "url": { "type": "string", "format": "uri" },
+          "note": {
+            "type": "string",
+            "description": "Short explanation of the contribution, shown as a tooltip on hover.",
+            "maxLength": 140
+          }
+        }
+      }
+    },
     "license": {
       "type": "string",
       "description": "SPDX license identifier. See https://spdx.org/licenses/",

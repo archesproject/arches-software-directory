@@ -71,6 +71,10 @@ docs: https://your-docs-url     # omit if no docs site
 license: AGPL-3.0-or-later      # SPDX identifier
 maintainers:
   - your-github-username
+contributors:                   # omit if there is no one else to credit
+  - name: Contributing organization
+    url: https://contributor.example
+    note: Development funded by Contributing organization
 arches_versions: ">=8.1,<9.0"  # PEP 440 version specifier
 domains:
   - cultural-heritage           # high-level subject area(s)
@@ -126,6 +130,7 @@ See [`schema.json`](schema.json) for the full JSON Schema definition. Key fields
 | `status`          | Yes      | `planning`, `experimental`, `alpha`, `beta`, `stable`, or `maintenance` |
 | `pypi`            | No       | PyPI package name                                          |
 | `docs`            | No       | Documentation URL                                          |
+| `contributors`    | No       | Non-maintainer credit (e.g. sponsors): `name`, optional `url` and `note` (tooltip text) |
 | `domains`         | No       | High-level subject domains                                 |
 | `tags`            | No       | Freeform search tags (lowercase, hyphen-separated)         |
 

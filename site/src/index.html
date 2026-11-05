@@ -128,7 +128,7 @@ title: Arches Software Directory — Community Applications, Extensions, Tools, 
         {%- for maintainer in pkg.maintainers %}
         <a href="https://github.com/{{ maintainer }}" rel="noopener noreferrer">@{{ maintainer }}</a>
         {%- if maintainer === "archesproject" -%}
-        <span class="archesproject-mark"><img src="/public/logo.svg" alt="Arches Project" class="archesproject-mark-logo"></span>
+        <span class="archesproject-mark" data-tooltip="Maintained by the Arches Project core team"><img src="/public/logo.svg" alt="Arches Project" class="archesproject-mark-logo"></span>
         {%- endif %}
         {%- if not loop.last %}, {% endif %}
         {%- endfor %}

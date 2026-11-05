@@ -6,6 +6,10 @@ pypi: arches-resource-merge
 license: GPL-3.0-or-later
 maintainers:
   - AdvanceServices
+contributors:
+  - name: Getty
+    url: https://www.getty.edu/
+    note: Contributed by Getty
 arches_versions: ">=7.6.12,<8.3.0"
 domains:
   - etl-module
