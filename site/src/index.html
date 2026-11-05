@@ -132,6 +132,18 @@ title: Arches Software Directory — Community Applications, Extensions, Tools, 
         {%- endif %}
         {%- if not loop.last %}, {% endif %}
         {%- endfor %}
+        {%- if pkg.contributors and pkg.contributors.length %}
+        <span class="owner-separator" aria-hidden="true"></span>
+        {%- for contributor in pkg.contributors %}
+        {%- set contributor_note = contributor.note or ("Contributed by " + contributor.name) %}
+        {%- if contributor.url %}
+        <a href="{{ contributor.url }}" class="card-contributor" data-tooltip="{{ contributor_note }}" rel="noopener noreferrer">{{ contributor.name }}</a>
+        {%- else %}
+        <span class="card-contributor" data-tooltip="{{ contributor_note }}" tabindex="0">{{ contributor.name }}</span>
+        {%- endif %}
+        {%- if not loop.last %}, {% endif %}
+        {%- endfor %}
+        {%- endif %}
       </p>
       {%- endif %}
 
