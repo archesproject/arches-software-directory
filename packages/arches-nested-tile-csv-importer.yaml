@@ -7,9 +7,11 @@ license: GPL-3.0-or-later
 maintainers:
   - AdvanceServices
 contributors:
-  - name: Getty
-    url: https://www.getty.edu/
-    note: Contributed by Getty
+  - name: Getty Digital
+    note: Contributed by Getty Digital and the Getty Research Institute
+  - name: Getty Research Institute
+    url: https://www.getty.edu/research/
+    note: Contributed by Getty Digital and the Getty Research Institute
 arches_versions: ">=7.6.17,<8.3.0"
 domains:
   - etl-module
