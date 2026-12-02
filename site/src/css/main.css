@@ -367,7 +367,7 @@ a:hover { color: var(--color-arches-red-dark); }
   color: var(--color-text-muted);
   text-decoration: none;
 }
-.package-card .card-contributor:hover {
+.package-card a.card-contributor:hover {
   color: var(--color-arches-red);
   text-decoration: underline;
 }
