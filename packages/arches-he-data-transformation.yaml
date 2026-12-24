@@ -1,0 +1,25 @@
+name: arches-he-data-transformation
+kind: extension
+summary: Provides extensions that transform or manipulate data during data entry, management and export activities.
+repository: https://github.com/HistoricEngland/arches-he-data-transformation
+pypi: arches-he-data-transformation
+license: AGPL-3.0-only
+maintainers:
+  - csmith-he
+  - khodgkinson-he
+  - aj-he
+contributors:
+  - name: Historic England
+    url: https://historicengland.org.uk
+    note: Development funded by Historic England
+arches_versions: ">=7.6.28,<8.0"
+domains:
+  - domain-agnostic
+tags:
+  - etl
+  - bulk-export
+  - html-export
+  - function
+  - auto-populate
+  - data-transformation
+status: stable
