@@ -1,0 +1,26 @@
+name: arches-he-location-extensions
+kind: extension
+summary: Functions, widgets and search filters that extend Arches' map and location capabilities and integrate with external GIS services.
+repository: https://github.com/HistoricEngland/arches-he-location-extensions
+pypi: arches-he-location-extensions
+license: AGPL-3.0-only
+maintainers:
+  - csmith-he
+  - khodgkinson-he
+  - phudson-he
+  - aj-he
+contributors:
+  - name: Historic England
+    url: https://historicengland.org.uk
+    note: Development funded by Historic England
+arches_versions: ">=7.6.28,<8.0"
+domains:
+  - domain-agnostic
+tags:
+  - function
+  - widget
+  - search
+  - map
+  - location
+  - gis
+status: stable
