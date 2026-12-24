@@ -1,6 +1,6 @@
 name: arches-he-sysref-funcs         # PyPI name or unique slug (lowercase, hyphens)
 kind: extension               # extension | application | tool | package
-summary: An Arches extension provides functions that ensures every resource has a unique, sequential Primary Reference Number or adds the Resource ID to a node on save.
+summary: Provides functions that ensures every resource has a unique, sequential Primary Reference Number or adds the Resource ID to a node on save.
 repository: https://github.com/HistoricEngland/arches-he-sysref-funcs
 pypi: arches-he-sysref-funcs         # omit if not on PyPI
 license: AGPL-3.0-only      # SPDX identifier
