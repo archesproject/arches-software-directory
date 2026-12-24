@@ -1,6 +1,6 @@
 name: arches-he-descriptors         # PyPI name or unique slug (lowercase, hyphens)
 kind: extension               # extension | application | tool | package
-summary: Build smarter resource names, descriptions and map popups using configurable rules that filter, combine and transform data from multiple cards.
+summary: Build resource names, descriptions and map popups with configurable rules to filter, combine and transform card data from across the graph.
 repository: https://github.com/HistoricEngland/arches-he-descriptors
 pypi: arches-he-descriptors         # omit if not on PyPI
 license: AGPL-3.0-only      # SPDX identifier
