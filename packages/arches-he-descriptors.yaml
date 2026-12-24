@@ -1,0 +1,23 @@
+name: arches-he-descriptors         # PyPI name or unique slug (lowercase, hyphens)
+kind: extension               # extension | application | tool | package
+summary: Build resource names, descriptions and map popups with configurable rules to filter, combine and transform card data from across the graph.
+repository: https://github.com/HistoricEngland/arches-he-descriptors
+pypi: arches-he-descriptors         # omit if not on PyPI
+license: AGPL-3.0-only      # SPDX identifier
+maintainers:
+  - RobOatesHistoricEngland
+  - aj-he
+contributors:                   # omit if there is no one else to credit
+  - name: Historic England
+    url: https://historicengland.org.uk
+    note: Development funded by Historic England
+arches_versions: ">=7.6.28,<8.0"  # PEP 440 version specifier
+domains:
+  - domain-agnostic         
+tags:
+  - function
+  - descriptors
+  - display-name
+  - description
+  - map-popup                    # lowercase, hyphen-separated
+status: stable            # planning | experimental | alpha | beta | stable | maintenance
