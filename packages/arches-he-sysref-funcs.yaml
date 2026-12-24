@@ -1,0 +1,23 @@
+name: arches-he-sysref-funcs         # PyPI name or unique slug (lowercase, hyphens)
+kind: extension               # extension | application | tool | package
+summary: Provides functions that ensures every resource has a unique, sequential Primary Reference Number or adds the Resource ID to a node on save.
+repository: https://github.com/HistoricEngland/arches-he-sysref-funcs
+pypi: arches-he-sysref-funcs         # omit if not on PyPI
+license: AGPL-3.0-only      # SPDX identifier
+maintainers:
+  - aj-he
+  - csmith-he
+contributors:                   # omit if there is no one else to credit
+  - name: Historic England
+    url: https://historicengland.org.uk
+    note: Development funded by Historic England
+arches_versions: ">=7.6.28,<8.0"  # PEP 440 version specifier
+domains:
+  - functions
+  - identification           
+tags:
+  - functions
+  - identification
+  - resource-id
+  - primary-reference-number                    # lowercase, hyphen-separated
+status: stable            # planning | experimental | alpha | beta | stable | maintenance
